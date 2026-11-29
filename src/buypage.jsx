@@ -196,8 +196,10 @@ function JournalHero({ onSponsor }) {
         @keyframes sbBookBob { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-12px) rotate(-3deg); } }
         @media (prefers-reduced-motion: no-preference) { .sb-jhero__art img { animation: sbBookBob 4s ease-in-out infinite; } }
         @media (max-width: 820px) {
-          .sb-jhero { grid-template-columns: 1fr !important; gap: 24px !important; text-align: center; }
+          .sb-jhero { grid-template-columns: 1fr !important; gap: 20px !important; text-align: center; padding-top: 56px !important; }
           .sb-jhero__art { order: -1; }
+          /* smaller book on mobile so the headline is visible sooner */
+          .sb-jhero__art img { width: min(200px, 50%) !important; }
           .sb-jhero__copy p { margin-left: auto; margin-right: auto; }
           .sb-jhero__copy .sb-marker { text-align: center; }
           .sb-hero-ctas { justify-content: center; }
