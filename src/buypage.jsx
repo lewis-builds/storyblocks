@@ -202,7 +202,10 @@ function JournalHero({ onSponsor }) {
           .sb-jhero__art img { width: min(200px, 50%) !important; }
           .sb-jhero__copy p { margin-left: auto; margin-right: auto; }
           .sb-jhero__copy .sb-marker { text-align: center; }
-          .sb-hero-ctas { justify-content: center; }
+          /* keep both CTAs on one row, sharing the width equally */
+          .sb-hero-ctas { justify-content: center; flex-wrap: nowrap !important; gap: 10px !important; }
+          .sb-hero-ctas > * { flex: 1 1 0 !important; min-width: 0 !important; justify-content: center !important;
+            padding-left: 12px !important; padding-right: 12px !important; font-size: 0.95rem !important; white-space: nowrap !important; }
         }
       `}</style>
       <div className="sb-wrap sb-jhero" style={{ position: 'relative', zIndex: 2, padding: '88px 24px 100px', display: 'grid', gridTemplateColumns: 'minmax(0,1.05fr) minmax(0,.95fr)', gap: 72, alignItems: 'center' }}>
